@@ -1,3 +1,10 @@
+The work on this plugin was funded by Sojo University Japan
+This is the code for the Moodle mobile version of the Gapfill question type. It requires the latest version of the Gapfill question type and will not work with the version in the Moodle plugins database as of now (January 2017).
+
+
+
+
+
 How to develop Moodle mobile apps
 https://docs.moodle.org/dev/Moodle_Mobile
 

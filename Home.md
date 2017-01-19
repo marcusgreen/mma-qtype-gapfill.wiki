@@ -8,15 +8,21 @@ Drag and drop questions work as click to select/click to paste, in the same way 
 
 It is delivered as a remote addon, meaning when visiting a site with the Mobile app, the plugin will be transparently downloaded and the questiontype will be usable in as part of the mobile app.
 
-I used the following batch file to build it (though the destination for the zip probably should be  
+I used the following batch file to build it (your folder structure may vary)
+<pre>
+del ..\www\mdl32\question\type\gapfill\mobile\qtype_gapfill.zip
+gulp remoteaddon -o ..\www\mdl32\question\type\gapfill\mobile\qtype_gapfill.zip -p www/addons/qtype/gapfill
+</pre>
+Because the mobile app depends on Web services it is good to be able to call them from the command line. I created the following batch file under windows to check if my remote addon was enabled.
+<pre>
+echo .
+curl "http://localhost/mdl32/webservice/rest/server.php?moodlewsrestformat=json" --data "wsfunction=tool_mobile_get_plugins_supporting_mobile&wstoken=13700d29e63c597cc4a1a6d560fd78b1"
+</pre>
 
-Because the mobile app depends on Web services it is good to be able to call them from the command line. I created the following batch file under windows to check if my remote addon was enabled. Note the long hash at the end is copied from a live moodle web session at 
+Note the long hash at the end is copied from a live moodle web session at 
 
 <pre>/admin/settings.php?section=webservicetokens</pre>
 
-
-echo .
-curl "http://localhost/mdl32/webservice/rest/server.php?moodlewsrestformat=json" --data "wsfunction=tool_mobile_get_plugins_supporting_mobile&wstoken=13700d29e63c597cc4a1a6d560fd78b1"
 
 How to develop Moodle mobile apps
 https://docs.moodle.org/dev/Moodle_Mobile

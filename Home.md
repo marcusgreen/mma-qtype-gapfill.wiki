@@ -6,7 +6,7 @@ It requires the latest version of the Gapfill question type and will not work wi
 
 Drag and drop questions work as click to select/click to paste, in the same way as the Moodle core questions such as Drag and Drop into text.
 
-It is delivered as a remote addon, meaning when visiting a site with the Mobile app, the plugin will be transparently downloaded and the questiontype will be usable in as part of the mobile app.
+It is delivered as a remote addon, meaning when visiting a site with the Mobile app, the plugin will be transparently downloaded and the questiontype will be usable in as part of the mobile app. Remote addons require Moodle 3.1 or later.
 
 I used the following batch file to build it (your folder structure may vary)
 <pre>

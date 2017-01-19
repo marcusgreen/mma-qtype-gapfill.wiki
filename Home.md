@@ -19,6 +19,8 @@ echo .
 curl "http://localhost/mdl32/webservice/rest/server.php?moodlewsrestformat=json" --data "wsfunction=tool_mobile_get_plugins_supporting_mobile&wstoken=13700d29e63c597cc4a1a6d560fd78b1"
 </pre>
 
+If you are on Windows and don't seem to have curl, the Windows version of git comes with a version.
+
 Note the long hash at the end is copied from a live moodle web session at 
 
 <pre>/admin/settings.php?section=webservicetokens</pre>

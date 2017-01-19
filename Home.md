@@ -1,8 +1,14 @@
 This is the code for the Moodle mobile version of the Gapfill question type, the development  was funded by Sojo University Japan. 
 
+http://www.sojo-u.ac.jp/en/
+
 It requires the latest version of the Gapfill question type and will not work with the version in the Moodle plugins database as of now (January 2017).
 
 Drag and drop questions work as click to select/click to paste, in the same way as the Moodle core questions such as Drag and Drop into text.
+
+It is delivered as a remote addon, meaning when visiting a site with the Mobile app, the plugin will be transparently downloaded and the questiontype will be usable in as part of the mobile app.
+
+I used the following batch file to build it (though the destination for the zip probably should be  
 
 Because the mobile app depends on Web services it is good to be able to call them from the command line. I created the following batch file under windows to check if my remote addon was enabled. Note the long hash at the end is copied from a live moodle web session at 
 

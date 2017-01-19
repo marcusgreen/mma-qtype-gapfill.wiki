@@ -4,7 +4,10 @@ It requires the latest version of the Gapfill question type and will not work wi
 
 Drag and drop questions work as click to select/click to paste, in the same way as the Moodle core questions such as Drag and Drop into text.
 
-Because the mobile app depends on Web services it is good to be able to call them from the command line. I created the following batch file under windows to check if my remote addon was enabled. Note the long hash at the end is copied from a live moodle session, visible at .
+Because the mobile app depends on Web services it is good to be able to call them from the command line. I created the following batch file under windows to check if my remote addon was enabled. Note the long hash at the end is copied from a live moodle web session at 
+
+<pre>/admin/settings.php?section=webservicetokens</pre>
+
 
 echo .
 curl "http://localhost/mdl32/webservice/rest/server.php?moodlewsrestformat=json" --data "wsfunction=tool_mobile_get_plugins_supporting_mobile&wstoken=13700d29e63c597cc4a1a6d560fd78b1"
